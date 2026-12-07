@@ -1,4 +1,4 @@
-<p align="center"><img src="../assets/hb-classic-banner.svg" alt="Honey Badger Universe LLC" width="960"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/.github/main/assets/hb-classic-banner.svg" alt="Honey Badger Universe LLC" width="960"></p>
 
 # Honey Badger Universe LLC
 
@@ -30,10 +30,10 @@ Independent software workshop focused on local-first, open-source software and p
 
 ## Standards and governance
 
-- [Security standard (HBSS)](../SECURITY-STANDARD.md)
-- [Community conduct (HBCS)](../CODE_OF_CONDUCT.md)
-- [Contributing](../CONTRIBUTING.md)
-- [Security reporting](../SECURITY.md)
+- [Security standard (HBSS)](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/SECURITY-STANDARD.md)
+- [Community conduct (HBCS)](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CODE_OF_CONDUCT.md)
+- [Contributing](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CONTRIBUTING.md)
+- [Security reporting](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/SECURITY.md)
 
 ## Independent personal projects
 
