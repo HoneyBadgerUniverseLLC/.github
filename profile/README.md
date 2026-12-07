@@ -16,17 +16,36 @@ Independent software workshop focused on local-first, open-source software and p
 
 ## LLC project portfolio
 
+### Operating systems and retro computing
+
 | Project | Purpose |
 |---|---|
-| [HB_Citadel](https://github.com/HoneyBadgerUniverseLLC/HB_Citadel) | One workbench for system administration, cryptography, and metadata privacy. |
-| [HB_Continuum](https://github.com/HoneyBadgerUniverseLLC/HB_Continuum) | Local-first personal archive and historical research workstation: email, documents and social exports; SQLCipher encryption; optional local AI |
-| [HB_Kestrel](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel) | Two fictional retro computers: Kestrel (1982, 6502) and Kestrel 16 (1992, 65816). Rust emulator, machine-code ROMs, BASIC, assemblers, cartridges and manuals. |
-| [HB_Link](https://github.com/HoneyBadgerUniverseLLC/HB_Link) | Local communications, development and management hub for Honey Badger Universe systems |
-| [HB_Sentinel](https://github.com/HoneyBadgerUniverseLLC/HB_Sentinel) | Local-first RSS/Atom signal monitor: grades what matters, verifies flagged items, keeps dossiers and cited reports. GUI, TUI, web, CLI, WASM. |
-| [HB_SunRise](https://github.com/HoneyBadgerUniverseLLC/HB_SunRise) | Resurrect decades-old Microsoft Money (.mny / .mbf) files natively on Windows, macOS, and Linux — zero dependencies, 100% offline. |
-| [HoneyLedger](https://github.com/HoneyBadgerUniverseLLC/HoneyLedger) | Honey Ledger is a self-contained Electron desktop application for individuals who want full control over their financial data. And loads MicroSoft Money files! |
-| [Repo_Tally](https://github.com/HoneyBadgerUniverseLLC/Repo_Tally) | Local-first GitHub repository analytics and historical traffic archive. |
-| [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) | A fast, native cellular automata laboratory built with Rust and egui. Explore 11 automaton modes, interactive visualization, scientific analysis, and reproducible experiments through a unified GUI and headless CLI. MIT licensed. |
+| [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS) | Independent hobby operating system for x86 hardware and virtual machines. |
+| [Pico/OS](https://github.com/HoneyBadgerUniverseLLC/Pico_OS) | Open-source computing environment for the Clockwork PicoCalc, with a shell, applications and programming languages. |
+| [Gizmo/OS](https://github.com/HoneyBadgerUniverseLLC/Gizmo_OS) | Native 65C02 operating environment for the RP6502 Picocomputer. |
+| [HB Kestrel](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel) | Fictional 6502 and 65816 retro computers, emulators, assemblers, BASIC and software. |
+
+### Local-first desktop applications
+
+| Project | Purpose |
+|---|---|
+| [HB Citadel](https://github.com/HoneyBadgerUniverseLLC/HB_Citadel) | System administration, cryptography and metadata privacy workbench. |
+| [HB Continuum](https://github.com/HoneyBadgerUniverseLLC/HB_Continuum) | Personal archive and historical research workstation with encrypted storage and optional local AI. |
+| [HB Sentinel](https://github.com/HoneyBadgerUniverseLLC/HB_Sentinel) | RSS and Atom monitoring, source verification and cited research reports. |
+| [HoneyLedger](https://github.com/HoneyBadgerUniverseLLC/HoneyLedger) | Local personal finance application with Microsoft Money import. |
+| [HB SunRise](https://github.com/HoneyBadgerUniverseLLC/HB_SunRise) | Offline recovery of historical Microsoft Money files. |
+| [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) | Native cellular automata laboratory with interactive visualization, scientific analysis and reproducible experiments. |
+
+### Development and interoperability
+
+| Project | Purpose |
+|---|---|
+| [HB Link](https://github.com/HoneyBadgerUniverseLLC/HB_Link) | Local communications, development and management hub for Honey Badger Universe systems. |
+| [Repo Tally](https://github.com/HoneyBadgerUniverseLLC/Repo_Tally) | Local-first GitHub repository analytics and historical traffic archive. |
+
+See each project's README, license and releases for current capabilities, supported platforms and development status. Experimental work is not necessarily ready for everyday use.
+
+[Browse all public LLC repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories)
 
 ## Standards and governance
 
