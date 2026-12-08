@@ -18,3 +18,5 @@ applicable license.
 
 See the [workshop philosophy](https://github.com/HoneyBadgerUniverseLLC#guiding-principles)
 and [security standard](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/SECURITY-STANDARD.md).
+
+Follow the [HB style standard](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/STYLE-STANDARD.md): straightforward code, concise READMEs, and complete documentation where needed.
