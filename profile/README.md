@@ -2,6 +2,8 @@
 
 # Honey Badger Universe LLC
 
+Owned by [James (James-HoneyBadger)](https://github.com/James-HoneyBadger), a retired client/server applications developer. Many of my software projects previously lived under my personal GitHub account and continue here under my LLC.
+
 An independent software workshop in Iowa. Hobby projects in operating systems, retro computing, programming languages, games and local-first applications.
 
 ## Guiding principles
