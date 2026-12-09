@@ -17,3 +17,7 @@ Write for the person using or maintaining the software. Put instructions where t
 ## Quality
 
 Do not trade correctness, accessibility, security, compatibility, attribution or useful tests for brevity. Verify claims. Keep license notices intact. Apply this standard to new work and when revising existing work, including AI-assisted contributions.
+
+## Maintenance and integration
+
+Apply [HBCI 1.0](HBCI.md) for proportionate CI and automation. The [CODE RED stabilization policy](CODE-RED.md) remains in effect until explicitly lifted.
