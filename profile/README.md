@@ -1,23 +1,47 @@
-![Honey Badger Universe LLC](https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/.github/main/assets/hb-classic-banner.svg)
+![Honey Badger Universe LLC — Old computers. New software. My own time.](https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/.github/main/assets/workshop-header.svg)
 
-# Honey Badger Universe LLC
+I’m [James Temple](https://github.com/James-HoneyBadger), a retired client/server applications developer in Iowa. This is my independent software workshop: operating systems, vintage computers, programming tools and applications I find useful. Open source, mostly for the fun of it.
 
-Owned by [James (James-HoneyBadger)](https://github.com/James-HoneyBadger), a retired client/server applications developer. Many of my software projects previously lived under my personal GitHub account and continue here under my LLC.
+## From the workbench
 
-An independent software workshop in Iowa. Hobby projects in operating systems, retro computing, programming languages, games and local-first applications.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/HoneyBadgerUniverseLLC/Vega_OS"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/Vega_OS/main/docs/images/tesseragrid-first-light.webp" alt="TesseraGrid running on Vega/OS hardware" width="380"></a>
+<br><strong><a href="https://github.com/HoneyBadgerUniverseLLC/Vega_OS">Vega/OS</a></strong><br>
+A standalone computer built around a little ESP32 VGA board.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/TesseraGrid/master/docs/screenshot.png" alt="TesseraGrid desktop application" width="380"></a>
+<br><strong><a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid">TesseraGrid</a></strong><br>
+Cellular automata, from modern desktops to unusual hardware.
+</td>
+</tr>
+</table>
 
-## Guiding principles
+**[HB Dominion/81](https://github.com/HoneyBadgerUniverseLLC/HB_Dominion_81)** — A new command environment for the Sinclair ZX81 I assembled in 1982. Early research, with native Z80 code under development.
 
-Software should run on your own hardware and keep your data under your control. Open formats, open source and optional local AI. No commercial deadlines or support commitments.
+## Explore the projects
 
-## Projects
+| Operating systems & hardware | Languages & development |
+| :--- | :--- |
+| [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS) · x86 | [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) · classic languages |
+| [Pico/OS](https://github.com/HoneyBadgerUniverseLLC/Pico_OS) · PicoCalc | [Lashon Studio](https://github.com/HoneyBadgerUniverseLLC/Lashon_Studio) · language construction |
+| [Gizmo/OS](https://github.com/HoneyBadgerUniverseLLC/Gizmo_OS) · RP6502 | [HB Kestrel](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel) · experimental computers |
+| [Neo/OS](https://github.com/HoneyBadgerUniverseLLC/Neo_OS) · Neo6502 | [HB Link](https://github.com/HoneyBadgerUniverseLLC/HB_Link) · local communications |
+| [Pocket/OS](https://github.com/HoneyBadgerUniverseLLC/Pocket_OS) · handheld research | [Repo Tally](https://github.com/HoneyBadgerUniverseLLC/Repo_Tally) · repository statistics |
 
-- [HB OS Foundry](https://github.com/HoneyBadgerUniverseLLC/HB_OS_Foundry) — independent operating systems.
-- [HB Retro Lab](https://github.com/HoneyBadgerUniverseLLC/HB_Retro_Lab) — vintage computers and emulation.
-- [HB Arcade](https://github.com/HoneyBadgerUniverseLLC/HB_Arcade) — games and interactive fiction.
-- [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) and [Lashon Studio](https://github.com/HoneyBadgerUniverseLLC/Lashon_Studio) — programming languages and development.
-- [Honey Ledger](https://github.com/HoneyBadgerUniverseLLC/Honey_Ledger) — personal finance and Microsoft Money recovery.
+| Applications | Games & experiments |
+| :--- | :--- |
+| [Honey Ledger](https://github.com/HoneyBadgerUniverseLLC/Honey_Ledger) · Microsoft Money recovery | [HB Arcade](https://github.com/HoneyBadgerUniverseLLC/HB_Arcade) · games |
+| [HB Continuum](https://github.com/HoneyBadgerUniverseLLC/HB_Continuum) · personal archives | [Iago Academy](https://github.com/HoneyBadgerUniverseLLC/Iago_Academy) · Reversi |
+| [HB Sentinel](https://github.com/HoneyBadgerUniverseLLC/HB_Sentinel) · news and research | [PebblePal](https://github.com/HoneyBadgerUniverseLLC/PebblePal) · virtual companion |
+| [HB Citadel](https://github.com/HoneyBadgerUniverseLLC/HB_Citadel) · privacy tools | [CHIP8](https://github.com/HoneyBadgerUniverseLLC/CHIP8) · classic computing |
 
-[All public projects](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) | [James's personal projects](https://github.com/James-HoneyBadger)
+[Browse all public repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) · [Personal GitHub](https://github.com/James-HoneyBadger)
 
-[Style standard](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/STYLE-STANDARD.md) | [Contributing](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CONTRIBUTING.md) | [Security standard](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/SECURITY-STANDARD.md) | [Code of conduct](../CODE_OF_CONDUCT.md)
+---
+
+These are hobby projects, not commercial products. Development and hardware support vary; see each project's README and license.
+
+<sub><a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/STYLE-STANDARD.md">Style</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/SECURITY-STANDARD.md">Security</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a></sub>
