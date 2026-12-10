@@ -7,9 +7,9 @@ I’m [James Temple](https://github.com/James-HoneyBadger), a retired client/ser
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/HoneyBadgerUniverseLLC/Vega_OS"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/Vega_OS/main/docs/images/tesseragrid-first-light.webp" alt="TesseraGrid running on Vega/OS hardware" width="380"></a>
+<a href="https://github.com/HoneyBadgerUniverseLLC/Vega_OS"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/.github/main/assets/vega-workbench.webp" alt="Vega/OS II running on a VGA monitor, with its keyboard, ESP32 board and Pico/OS beside it" width="380"></a>
 <br><strong><a href="https://github.com/HoneyBadgerUniverseLLC/Vega_OS">Vega/OS</a></strong><br>
-A standalone computer built around a little ESP32 VGA board.
+A standalone computer built around a little ESP32 VGA board. Pico/OS makes a guest appearance on the left.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/TesseraGrid/master/docs/screenshots/random-soup-demo.gif" alt="TesseraGrid browser demo showing a random Game of Life population evolving" width="380"></a>
