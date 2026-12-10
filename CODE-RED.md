@@ -1,23 +1,20 @@
-# Portfolio readiness - CODE YELLOW
+# Portfolio readiness - CODE RED
 
-Status: CODE YELLOW portfolio-wide, authorized by the maintainer on 2026-12-08. The portfolio-wide CODE RED freeze is lifted; targeted CODE RED restrictions remain in effect for the projects listed below. Scope: all repositories under HoneyBadgerUniverseLLC and James-HoneyBadger and their local worktrees.
+Status: CODE RED portfolio-wide, authorized by the maintainer on 2026-12-10. This supersedes the 2026-12-08 CODE YELLOW policy. Scope: all repositories under HoneyBadgerUniverseLLC and James-HoneyBadger and their local worktrees.
 
-## CODE YELLOW - controlled recovery
+## Stabilization only
 
-- Maintenance and qualification remain the priority. Small, controlled changes and normal development are permitted outside the targeted lockdowns.
-- Keep PRs manageable, run relevant local checks, and verify remote CI before merging. No new repository proliferation or unnecessary infrastructure. Releases require appropriate qualification and maintainer approval.
-- HBCI 1.0 remains in force: no Dependabot-generated PRs, no duplicate automation, no bypass of security or correctness checks.
+Suspend new features, discretionary releases, new repositories and broad refactoring. Prioritize reproducible defect repair, data integrity, security remediation, build/test reliability, documentation corrections, dependency compatibility and previously approved consolidation or recovery. Apply the same refinement standard to every active product; review usability and remove misleading success states without adding feature bloat.
 
-## Targeted CODE RED - stabilization only
+## Initial priority
 
 | Project | Outstanding focus |
 | --- | --- |
-| Pico/OS | Firmware size regression, older PR reconciliation, hardware qualification |
-| Mellivora/OS | Filesystem integrity and outstanding performance/CI regression qualification |
-| HB Continuum | Archive export repair qualification, stale PRs, release verification |
-| Honey Ledger / HB SunRise | Reconcile divergent Money decoder implementations, verify data integrity |
-
-For these projects, no new features, discretionary releases or broad refactoring. Only defect repair, security remediation, test/build reliability, documentation corrections, dependency compatibility and previously approved consolidation or recovery work. Keep the restrictions until the maintainer explicitly lifts them.
+| HB Continuum | Final candidate CI, review fixes, interactive qualification and installer checksums |
+| Honey Ledger / HB SunRise | Reconcile decoder implementations and verify financial data integrity |
+| HB Citadel | Investigate failed container fuzz soak |
+| Pico/OS and Mellivora/OS | Firmware size, filesystem integrity, CI and hardware qualification |
+| Remaining active repositories | Inventory failed checks, review findings, dependencies, usability and packaging; repair in risk order |
 
 ## Standing safeguards
 
@@ -28,4 +25,4 @@ For these projects, no new features, discretionary releases or broad refactoring
 - Prefer small compatible dependency updates and security fixes; defer nonessential breaking upgrades until qualified. Do not suppress security advisories.
 - Record every unresolved failure, its evidence, and the next repair step. Do not claim a release or portfolio is qualified without evidence.
 
-Exit criteria for targeted CODE RED: outstanding defects investigated and repaired or explicitly dispositioned; applicable local and remote checks pass; maintainer explicitly lifts the restriction. Portfolio CODE GREEN requires remaining failures and consolidation issues to be resolved or explicitly dispositioned and maintainer approval. A readiness level is a development policy, not a certification or technical access restriction.
+Exit criteria: outstanding defects investigated and repaired or explicitly dispositioned; applicable local and remote checks pass; maintainer explicitly lifts the restriction. A readiness level is a development policy, not a certification or technical access restriction.
