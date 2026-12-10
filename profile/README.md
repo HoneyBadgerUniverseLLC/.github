@@ -12,9 +12,9 @@ I’m [James Temple](https://github.com/James-HoneyBadger), a retired client/ser
 A standalone computer built around a little ESP32 VGA board.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/TesseraGrid/master/docs/screenshot.png" alt="TesseraGrid desktop application" width="380"></a>
+<a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/TesseraGrid/master/docs/screenshots/random-soup-demo.gif" alt="TesseraGrid browser demo showing a random Game of Life population evolving" width="380"></a>
 <br><strong><a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid">TesseraGrid</a></strong><br>
-Cellular automata, from modern desktops to unusual hardware.
+Cellular automata in motion, from modern desktops to unusual hardware.
 </td>
 </tr>
 </table>
