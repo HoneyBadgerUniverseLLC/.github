@@ -2,12 +2,6 @@
 
 I’m [James Temple](https://github.com/James-HoneyBadger), a retired client/server applications developer in Iowa. This is my independent software workshop: operating systems, vintage computers, programming tools and applications I find useful. Open source, mostly for the fun of it.
 
-> **Because it works.**<br>
-> <img src="assets/complaints-comic-sans.png" width="348" alt="Complaints will be mapped to /dev/null.">
->
-> — James Temple, Chief Heretic<br>
-> Honey Badger Universe LLC 🦡
-
 ## From the workbench
 
 <table>
