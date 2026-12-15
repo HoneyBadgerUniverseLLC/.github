@@ -1,6 +1,9 @@
 ![Honey Badger Universe LLC — Old computers. New software. My own time.](https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/.github/main/assets/workshop-header.svg)
 
-I’m [James Temple](https://github.com/James-HoneyBadger), a retired client/server applications developer in Iowa. This is my independent software workshop: operating systems, vintage computers, programming tools and applications I find useful. Open source, mostly for the fun of it.
+I’m [James Temple](https://github.com/James-HoneyBadger), a retired client/server developer in Iowa. I still have the Sinclair ZX81 I put together in 1982. The keyboard works, so naturally I’m writing software for it.
+
+**Nobody asked for it. Honey Badger delivers.**<br>
+Because it works… ’nuff said.
 
 ## From the workbench
 
@@ -9,27 +12,33 @@ I’m [James Temple](https://github.com/James-HoneyBadger), a retired client/ser
 <td width="50%" valign="top">
 <a href="https://github.com/HoneyBadgerUniverseLLC/Vega_OS"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/.github/main/assets/vega-workbench.webp" alt="Vega/OS II running on a VGA monitor, with its keyboard, ESP32 board and Pico/OS beside it" width="380"></a>
 <br><strong><a href="https://github.com/HoneyBadgerUniverseLLC/Vega_OS">Vega/OS</a></strong><br>
-A standalone computer built around a little ESP32 VGA board. Pico/OS makes a guest appearance on the left.
+A standalone computer built around a little ESP32 VGA board. On the left is the PicoCalc running Pico/OS, now called <a href="https://github.com/HoneyBadgerUniverseLLC/Satchel_OS">Satchel/OS</a>.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/TesseraGrid/master/docs/screenshots/random-soup-demo.gif" alt="TesseraGrid browser demo showing a random Game of Life population evolving" width="380"></a>
 <br><strong><a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid">TesseraGrid</a></strong><br>
-Cellular automata in motion, from modern desktops to unusual hardware.
+Start with a glider or try a rule of your own. There are even versions for <a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_TempleOS">TempleOS</a> and <a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_SerenityOS">SerenityOS</a>.
 </td>
 </tr>
 </table>
 
-**[HB Dominion/81](https://github.com/HoneyBadgerUniverseLLC/HB_Dominion_81)** — A new command environment for the Sinclair ZX81 I assembled in 1982. Early research, with native Z80 code under development.
+**[HB PILOT](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT)** — In 1981, I wrote a PILOT editor and interpreter for my father’s KIM-1. Forty-five years later, I got the handwritten machine-code listings running again. You can try the original FREDDIE PILOT and its modern successor.
+
+**[HB Dominion/81](https://github.com/HoneyBadgerUniverseLLC/HB_Dominion_81)** — The plan is to put that ZX81 in charge of the other computers in my collection. I’m working on the Z80 code for the command console.
+
+**One Jornada, two ways.** [HB Wayfarer](https://github.com/HoneyBadgerUniverseLLC/HB_Wayfarer) follows Windows CE and NetBSD on my HP Jornada 620LX. [HB Odyssey](https://github.com/HoneyBadgerUniverseLLC/HB_Odyssey) is the emulator project. I used a ROM from that same handheld to boot Windows CE on an Apple silicon Mac.
 
 ## Explore the projects
 
 | Operating systems & hardware | Languages & development |
 | :--- | :--- |
-| [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS) · x86 | [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) · classic languages |
-| [Pico/OS](https://github.com/HoneyBadgerUniverseLLC/Pico_OS) · PicoCalc | [Lashon Studio](https://github.com/HoneyBadgerUniverseLLC/Lashon_Studio) · language construction |
+| [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS) · x86 | [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) · ten classic languages |
+| [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) · PicoCalc | [Lashon Studio](https://github.com/HoneyBadgerUniverseLLC/Lashon_Studio) · language construction |
 | [Gizmo/OS](https://github.com/HoneyBadgerUniverseLLC/Gizmo_OS) · RP6502 | [HB Kestrel](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel) · experimental computers |
 | [Neo/OS](https://github.com/HoneyBadgerUniverseLLC/Neo_OS) · Neo6502 | [HB Link](https://github.com/HoneyBadgerUniverseLLC/HB_Link) · local communications |
 | [Pocket/OS](https://github.com/HoneyBadgerUniverseLLC/Pocket_OS) · handheld research | [Repo Tally](https://github.com/HoneyBadgerUniverseLLC/Repo_Tally) · repository statistics |
+| [Lyra/OS](https://github.com/HoneyBadgerUniverseLLC/Lyra_OS) · ESP32 touchscreen | [LoreSmith](https://github.com/HoneyBadgerUniverseLLC/LoreSmith) · interactive fiction |
+| [Rogue/OS](https://github.com/HoneyBadgerUniverseLLC/Rogue_OS) · 65C02 research | [HB Windows 2000](https://github.com/HoneyBadgerUniverseLLC/HB_Windows_2000) · native applications and tools |
 
 | Applications | Games & experiments |
 | :--- | :--- |
@@ -42,6 +51,8 @@ Cellular automata in motion, from modern desktops to unusual hardware.
 
 ---
 
-These are hobby projects, not commercial products. Development and hardware support vary; see each project's README and license.
+I work on these projects for fun. Each repository has its own license. Check its README for build instructions and hardware support.
+
+*All complaints mapped to `/dev/null`.*
 
 <sub><a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/STYLE-STANDARD.md">Style</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/SECURITY-STANDARD.md">Security</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a></sub>
