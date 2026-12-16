@@ -47,7 +47,7 @@ Start with a glider or try a rule of your own. There are even versions for <a hr
 | [HB Sentinel](https://github.com/HoneyBadgerUniverseLLC/HB_Sentinel) · news and research | [PebblePal](https://github.com/HoneyBadgerUniverseLLC/PebblePal) · virtual companion |
 | [HB Citadel](https://github.com/HoneyBadgerUniverseLLC/HB_Citadel) · privacy tools | [CHIP8](https://github.com/HoneyBadgerUniverseLLC/CHIP8) · classic computing |
 
-[Browse all public repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) · [Personal GitHub](https://github.com/James-HoneyBadger)
+[Browse all public repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) · [Website](https://honeybadgeruniverse.com/) · [Personal GitHub](https://github.com/James-HoneyBadger)
 
 ---
 
