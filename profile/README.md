@@ -17,7 +17,7 @@ A standalone computer built around a little ESP32 VGA board. On the left is the 
 <td width="50%" valign="top">
 <a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid"><img src="https://raw.githubusercontent.com/HoneyBadgerUniverseLLC/TesseraGrid/master/docs/screenshots/random-soup-demo.gif" alt="TesseraGrid browser demo showing a random Game of Life population evolving" width="380"></a>
 <br><strong><a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid">TesseraGrid</a></strong><br>
-Start with a glider or try a rule of your own. There are even versions for <a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_TempleOS">TempleOS</a> and <a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_SerenityOS">SerenityOS</a>.
+Start with a glider or try a rule of your own. There are even versions for <a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_TempleOS">TempleOS</a> and <a href="https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_SerenityOS">SerenityOS</a>. <a href="https://github.com/HoneyBadgerUniverseLLC/Tessera_OS">Tessera/OS</a> is a new bare-metal port intended to turn my HP iPAQ h4150 into a dedicated cellular automata handheld.
 </td>
 </tr>
 </table>
@@ -36,7 +36,7 @@ Start with a glider or try a rule of your own. There are even versions for <a hr
 | [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) · PicoCalc | [Lashon Studio](https://github.com/HoneyBadgerUniverseLLC/Lashon_Studio) · language construction |
 | [Gizmo/OS](https://github.com/HoneyBadgerUniverseLLC/Gizmo_OS) · RP6502 | [HB Kestrel](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel) · experimental computers |
 | [Neo/OS](https://github.com/HoneyBadgerUniverseLLC/Neo_OS) · Neo6502 | [HB Link](https://github.com/HoneyBadgerUniverseLLC/HB_Link) · local communications |
-| [Pocket/OS](https://github.com/HoneyBadgerUniverseLLC/Pocket_OS) · handheld research | [Repo Tally](https://github.com/HoneyBadgerUniverseLLC/Repo_Tally) · repository statistics |
+| [Tessera/OS](https://github.com/HoneyBadgerUniverseLLC/Tessera_OS) · iPAQ cellular automata appliance | [Repo Tally](https://github.com/HoneyBadgerUniverseLLC/Repo_Tally) · repository statistics |
 | [Lyra/OS](https://github.com/HoneyBadgerUniverseLLC/Lyra_OS) · ESP32 touchscreen | [LoreSmith](https://github.com/HoneyBadgerUniverseLLC/LoreSmith) · interactive fiction |
 | [Rogue/OS](https://github.com/HoneyBadgerUniverseLLC/Rogue_OS) · 65C02 research | [HB Windows 2000](https://github.com/HoneyBadgerUniverseLLC/HB_Windows_2000) · native applications and tools |
 
