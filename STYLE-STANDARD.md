@@ -21,3 +21,9 @@ Do not trade correctness, accessibility, security, compatibility, attribution or
 ## Maintenance and integration
 
 Apply [HBCI 1.0](HBCI.md) for proportionate CI and automation. The [CODE RED stabilization policy](CODE-RED.md) remains in effect until explicitly lifted.
+
+## Repository organization
+
+Use the established public project name in the README and About description; internal identifiers need not change. Keep repository links current after ownership moves and renames. Distinguish personal products, LLC projects, upstream contribution forks, historical snapshots and research prototypes. The [public project directory](PROJECTS.md) is the portfolio navigation entry point; never include private repositories in public indexes.
+
+State supported targets and maturity honestly: experimental, preview, released, maintenance-only, archived or reserved as applicable. A build, hardware test, store approval and public release are distinct milestones. Preserve useful screenshots and specialist documentation; put beginner instructions before implementation details. For OS projects, keep a user guide and a separate technical guide. Keep the About description concise, with relevant search topics and a working project-specific homepage when one exists. Keep prior grants, provenance and notices intact; see the [licensing policy](LICENSING-POLICY.md).
