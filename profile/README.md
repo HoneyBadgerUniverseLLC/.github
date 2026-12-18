@@ -45,9 +45,9 @@ Start with a glider or try a rule of your own. There are even versions for <a hr
 | [Honey Ledger](https://github.com/HoneyBadgerUniverseLLC/Honey_Ledger) · Microsoft Money recovery | [HB Arcade](https://github.com/HoneyBadgerUniverseLLC/HB_Arcade) · games |
 | [HB Continuum](https://github.com/HoneyBadgerUniverseLLC/HB_Continuum) · personal archives | [Iago Academy](https://github.com/HoneyBadgerUniverseLLC/Iago_Academy) · Reversi |
 | [HB Sentinel](https://github.com/HoneyBadgerUniverseLLC/HB_Sentinel) · news and research | [PebblePal](https://github.com/HoneyBadgerUniverseLLC/PebblePal) · virtual companion |
-| [HB Citadel](https://github.com/HoneyBadgerUniverseLLC/HB_Citadel) · privacy tools | [CHIP8](https://github.com/HoneyBadgerUniverseLLC/CHIP8) · classic computing |
+| [HB Citadel](https://github.com/HoneyBadgerUniverseLLC/HB_Citadel) · privacy tools | [HB COSMAC](https://github.com/HoneyBadgerUniverseLLC/HB_Cosmac) · CHIP-8 and classic computing |
 
-[Browse all public repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) · [Website](https://honeybadgeruniverse.com/) · [Personal GitHub](https://github.com/James-HoneyBadger)
+[Complete project directory](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/PROJECTS.md) · [Browse all public repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) · [Website](https://honeybadgeruniverse.com/) · [Personal GitHub](https://github.com/James-HoneyBadger)
 
 ---
 
@@ -55,4 +55,4 @@ I work on these projects for fun. Each repository has its own license. Check its
 
 *All complaints mapped to `/dev/null`.*
 
-<sub><a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/STYLE-STANDARD.md">Style</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/SECURITY-STANDARD.md">Security</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a></sub>
+<sub><a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/STYLE-STANDARD.md">Style</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/LICENSING-POLICY.md">Licensing</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/SECURITY-STANDARD.md">Security</a> · <a href="https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/CODE_OF_CONDUCT.md">Code of conduct</a></sub>
