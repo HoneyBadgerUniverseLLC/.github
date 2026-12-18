@@ -5,3 +5,5 @@ See [organization profile](profile/README.md) and the standards in this reposito
 [Style standard](STYLE-STANDARD.md)
 
 [Licensing policy](LICENSING-POLICY.md) | [Governance licensing scope](NOTICE.md)
+
+[Public project directory](PROJECTS.md)
