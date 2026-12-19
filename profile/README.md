@@ -28,6 +28,8 @@ Start with a glider or try a rule of your own. There are even versions for <a hr
 
 **One Jornada, two ways.** [HB Wayfarer](https://github.com/HoneyBadgerUniverseLLC/HB_Wayfarer) follows Windows CE and NetBSD on my HP Jornada 620LX. [HB Odyssey](https://github.com/HoneyBadgerUniverseLLC/HB_Odyssey) is the emulator project. I used a ROM from that same handheld to boot Windows CE on an Apple silicon Mac.
 
+**[Tessera Bloom](https://github.com/James-HoneyBadger/Tessera_Bloom)** — A pocket garden of living cellular patterns for iPhone, iPad and Apple Watch, separate from TesseraGrid Lab. [Support](https://honeybadgeruniverse.com/apps/tessera-bloom/support.html) · [Privacy](https://honeybadgeruniverse.com/apps/tessera-bloom/privacy.html)
+
 ## Explore the projects
 
 | Operating systems & hardware | Languages & development |
