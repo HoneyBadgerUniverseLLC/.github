@@ -45,7 +45,7 @@ Start with a glider or try a rule of your own. There are even versions for <a hr
 | [Honey Ledger](https://github.com/HoneyBadgerUniverseLLC/Honey_Ledger) · Microsoft Money recovery | [HB Arcade](https://github.com/HoneyBadgerUniverseLLC/HB_Arcade) · games |
 | [HB Continuum](https://github.com/HoneyBadgerUniverseLLC/HB_Continuum) · personal archives | [Iago Academy](https://github.com/HoneyBadgerUniverseLLC/Iago_Academy) · Reversi |
 | [HB Sentinel](https://github.com/HoneyBadgerUniverseLLC/HB_Sentinel) · news and research | [PebblePal](https://github.com/HoneyBadgerUniverseLLC/PebblePal) · virtual companion |
-| [HB Citadel](https://github.com/HoneyBadgerUniverseLLC/HB_Citadel) · privacy tools | [HB COSMAC](https://github.com/HoneyBadgerUniverseLLC/HB_Cosmac) · CHIP-8 and classic computing |
+| [HB Citadel](https://github.com/HoneyBadgerUniverseLLC/HB_Citadel) · privacy tools | [HB Olbers](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers) · CHIP-8 and classic computing |
 
 [Complete project directory](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/PROJECTS.md) · [Browse all public repositories](https://github.com/orgs/HoneyBadgerUniverseLLC/repositories) · [Website](https://honeybadgeruniverse.com/) · [Personal GitHub](https://github.com/James-HoneyBadger)
 

@@ -77,7 +77,7 @@ The Honey Badger Universe LLC and James Temple portfolios are grouped by purpose
 | Project | Portfolio | Scope |
 | --- | --- | --- |
 | [HB Kestrel](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel) | LLC | Fictional 6502 and 65816 computers. |
-| [HB COSMAC](https://github.com/HoneyBadgerUniverseLLC/HB_Cosmac) | LLC | RCA COSMAC VIP and CHIP-8 emulator. |
+| [HB Olbers](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers) | LLC | RCA COSMAC VIP and CHIP-8 emulator. |
 | [HB Dominion/81](https://github.com/HoneyBadgerUniverseLLC/HB_Dominion_81) | LLC | ZX81 command-console research. |
 | [HB SiDi FPGA](https://github.com/HoneyBadgerUniverseLLC/HB_Sidi_FPGA) | LLC | Planning-stage FPGA research. |
 | [HB Wayfarer](https://github.com/HoneyBadgerUniverseLLC/HB_Wayfarer) | LLC | Physical HP Jornada development. |
