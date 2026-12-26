@@ -2,7 +2,7 @@
 
 Independent software workshop. Local-first software, classic programming languages and retro computing.
 
-**[Project directory](https://honeybadgeruniverse.com/)** · [Public Linux distribution](https://github.com/HoneyBadgerUniverseLLC/HBU_Linux_Distribution)
+**[Project directory](https://honeybadgeruniverse.com/)** · [Public Linux distribution](https://github.com/HoneyBadgerUniverseLLC/HBU_Linux_Distribution) · [HBU Discord community](https://discord.gg/Vu2sq8WYbN) · [James’s personal projects](https://github.com/James-HoneyBadger)
 
 ## Development tools
 - [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — classic languages and development environment
@@ -13,6 +13,8 @@ Independent software workshop. Local-first software, classic programming languag
 - [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS) — independent x86 hobby OS
 - [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) — PicoCalc operating environment
 - [HB Kestrel](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel) and [HB Olbers](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers) — retro computing laboratories
+- [HB Link](https://github.com/HoneyBadgerUniverseLLC/HB_Link) — local communications and management hub
+- [TesseraGrid KIM Uno](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno) — cellular automata on 6502 hardware
 
 ## Applications
 - [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) — cellular automata
