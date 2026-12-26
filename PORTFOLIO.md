@@ -1,0 +1,33 @@
+# Portfolio — project lifecycle and platforms
+
+Project documentation and the current release notes are authoritative. A listed target is not a claim that every device or OS version has been independently qualified, nor is it a support SLA.
+
+- **Active:** ongoing maintenance or development.
+- **Golden:** stable baseline, bug fixes only.
+- **Experimental:** development/research; not production qualified.
+- **Historical:** historical preservation or compatibility, not a claim of modern operating-system support.
+
+| Project | Lifecycle | Documented targets | Dependency inventory | Contributors |
+|---|---|---|---|---|
+| [HB Link](https://github.com/HoneyBadgerUniverseLLC/HB_Link) | Active | Local host tools; see user guide | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/HB_Link/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/HB_Link/graphs/contributors) |
+| [Farthing Register](https://github.com/HoneyBadgerUniverseLLC/Farthing_Register) | Active | Linux, macOS, Windows desktop packages; see release notes | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/Farthing_Register/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/Farthing_Register/graphs/contributors) |
+| [TesseraGrid KIMUno](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno) | Historical | KIM Uno / KIM-1 | See project notices | [History](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno/graphs/contributors) |
+| [Iago Academy](https://github.com/HoneyBadgerUniverseLLC/Iago_Academy) | Active | Python 3.10+ desktop | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/Iago_Academy/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/Iago_Academy/graphs/contributors) |
+| [honeybadgeruniversellc.github.io](https://github.com/HoneyBadgerUniverseLLC/honeybadgeruniversellc.github.io) | Active | Web browser | See project notices | [History](https://github.com/HoneyBadgerUniverseLLC/honeybadgeruniversellc.github.io/graphs/contributors) |
+| [LoreSmith](https://github.com/HoneyBadgerUniverseLLC/LoreSmith) | Active | Linux x86-64, macOS arm64, Windows x86-64 release packages | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/LoreSmith/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/LoreSmith/graphs/contributors) |
+| [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) | Active | Linux x86-64, macOS arm64, Windows x86-64; separate platform ports | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/TesseraGrid/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid/graphs/contributors) |
+| [HB Kestrel](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel) | Active | Rust host emulator; see Quickstart | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/HB_Kestrel/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel/graphs/contributors) |
+| [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) | Active | macOS arm64, Linux, browser edition; see current downloads | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/Time_Warp_Studio/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio/graphs/contributors) |
+| [HBU Linux Distribution](https://github.com/HoneyBadgerUniverseLLC/HBU_Linux_Distribution) | Active | Slackware / Snap packaging directory | See project notices | [History](https://github.com/HoneyBadgerUniverseLLC/HBU_Linux_Distribution/graphs/contributors) |
+| [Satchel OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) | Golden | Clockwork PicoCalc: Pico, Pico 2, Pico 2 W; see 5.0.0 | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/Satchel_OS/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS/graphs/contributors) |
+| [HB Olbers](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers) | Active | Python; reconstructed CDP1802 / CHIP-8 environment | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/HB_Olbers/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers/graphs/contributors) |
+| [HB PILOT](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT) | Active | Cross-platform interpreter; macOS arm64 release and native preview | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/HB_PILOT/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT/graphs/contributors) |
+| [HB Continuum](https://github.com/HoneyBadgerUniverseLLC/HB_Continuum) | Active | Latest published binaries: Linux and Windows; macOS source build only for 2.5.1 | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/HB_Continuum/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/HB_Continuum/graphs/contributors) |
+| [Mellivora OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS) | Active | 32-bit BIOS x86 VM; physical boot experimental | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/Mellivora_OS/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS/graphs/contributors) |
+| [HB Sentinel](https://github.com/HoneyBadgerUniverseLLC/HB_Sentinel) | Active | Linux, macOS arm64, Windows, WASM release packages | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/HB_Sentinel/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/HB_Sentinel/graphs/contributors) |
+| [HB SunRise](https://github.com/HoneyBadgerUniverseLLC/HB_SunRise) | Active | Linux, macOS and Windows release packages | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/HB_SunRise/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/HB_SunRise/graphs/contributors) |
+| [Lashon Studio](https://github.com/HoneyBadgerUniverseLLC/Lashon_Studio) | Active | Python tooling and native/compiler targets; see Quickstart | [SPDX export](https://api.github.com/repos/HoneyBadgerUniverseLLC/Lashon_Studio/dependency-graph/sbom) | [History](https://github.com/HoneyBadgerUniverseLLC/Lashon_Studio/graphs/contributors) |
+
+GitHub's SPDX inventory reflects its current dependency graph, not an independent audit or a release-specific SBOM. Firmware and manually vendored dependencies may require a project-specific inventory. Contributors are credited through the repository's contribution history and existing notices; third-party licenses and attribution remain authoritative.
+
+[Release integrity guidance](RELEASING.md)
