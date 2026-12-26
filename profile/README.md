@@ -23,3 +23,5 @@ Independent software workshop. Local-first software, classic programming languag
 Each repository contains its license, source and applicable documentation. Public downloads are linked from the project's Releases page. Development is independent; no service-level commitments are offered.
 
 Because it works… ’nuff said.
+
+[Project lifecycle, platform directory, dependency inventories and contributors](https://github.com/HoneyBadgerUniverseLLC/.github/blob/main/PORTFOLIO.md)
