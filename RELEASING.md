@@ -1,5 +1,14 @@
 # Release checklist
 
+## Repository and publisher boundary
+
+- This checklist applies to repositories maintained under `HoneyBadgerUniverseLLC`. Confirm the canonical owner and repository, local checkout remote, intended branch/tag, and destination before a push or release. Do not publish personal projects from this account.
+- Keep release artifacts, CI configuration, signing credentials, store publisher accounts and support records associated with the correct project and ownership side. Confirm the intended publisher before submitting to a store; do not transfer a repository, signing identity or listing without James's explicit approval.
+- A link, shared name or shared engine does not change ownership or licensing. Cross-account source reuse must preserve the applicable license, copyright, attribution and upstream revision. Keep existing grants and third-party restrictions intact.
+- Do not expose private projects, credentials or internal evidence in a public profile, directory or release.
+
+## Qualification and publication
+
 1. Confirm the intended version and scope; use the project's qualification gates.
 2. Verify source, license, attribution and supported target platforms.
 3. Run the appropriate CI and hardware tests. Do not describe an incomplete test as passing.
