@@ -8,7 +8,7 @@ Some of these projects keep older computing environments useful. Others explore 
 
 **[Project directory](https://honeybadgeruniverse.com/)** · [Public Linux distribution](https://github.com/HoneyBadgerUniverseLLC/HBU_Linux_Distribution) · [HBU Discord community](https://discord.gg/Vu2sq8WYbN) · [James’s personal projects](https://github.com/James-HoneyBadger)
 
-The roots go back to [James's 1981 PILOT interpreter for the KIM-1](https://github.com/James-HoneyBadger/Freddie_PILOT_1981). His personal experiments, including [Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn), share the same philosophy but remain personal projects, separate from the LLC.
+The roots go back to [James's 1981 PILOT interpreter for the KIM-1](https://github.com/James-HoneyBadger/Freddie_PILOT_1981). His personal experiments, including [Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn), share the same philosophy but remain personal projects, separate from the LLC. The project lists below contain LLC repositories only. Personal editions and platform ports are maintained under James's personal account; any shared source retains its applicable license and attribution.
 
 ## Development tools
 - [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — classic languages and development environment
