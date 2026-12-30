@@ -8,7 +8,7 @@ Some of these projects keep older computing environments useful. Others explore 
 
 **[Project directory](https://honeybadgeruniverse.com/)** · [Public Linux distribution](https://github.com/HoneyBadgerUniverseLLC/HBU_Linux_Distribution) · [HBU Discord community](https://discord.gg/Vu2sq8WYbN) · [James’s personal projects](https://github.com/James-HoneyBadger)
 
-The roots go back to [James's 1981 PILOT interpreter for the KIM-1](https://github.com/James-HoneyBadger/Freddie_PILOT_1981). His personal experiments, including [Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn), share the same philosophy but remain personal projects, separate from the LLC. The project lists below contain LLC repositories only. Personal editions and platform ports are maintained under James's personal account; any shared source retains its applicable license and attribution.
+The roots go back to [James's 1981 PILOT interpreter for the KIM-1](https://github.com/James-HoneyBadger/Freddie_PILOT_1981). His personal experiments, including [Project Brassyn](https://github.com/James-HoneyBadger/Project_Brassyn), share the same philosophy but remain personal projects, separate from the LLC. The project lists below contain LLC repositories only. Experimental personal platform ports are maintained under James's personal account; any shared source retains its applicable license and attribution.
 
 ## Development tools
 - [Time Warp Studio](https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio) — classic languages and development environment
@@ -16,13 +16,16 @@ The roots go back to [James's 1981 PILOT interpreter for the KIM-1](https://gith
 - [HB PILOT](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT) — PILOT interpreter and editor
 
 ## Operating environments and retro computing
-- [Mellivora/OS](https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS) — independent x86 hobby OS
 - [Satchel/OS](https://github.com/HoneyBadgerUniverseLLC/Satchel_OS) — PicoCalc operating environment
-- [HB Kestrel](https://github.com/HoneyBadgerUniverseLLC/HB_Kestrel) and [HB Olbers](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers) — retro computing laboratories
+- [HB Olbers](https://github.com/HoneyBadgerUniverseLLC/HB_Olbers) — retro computing laboratory
 - [HB Link](https://github.com/HoneyBadgerUniverseLLC/HB_Link) — local communications and management hub
-- [TesseraGrid KIM Uno](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid_KIMUno) — cellular automata on 6502 hardware
 
 ## Applications
+- [TesseraGrid Lab](https://github.com/HoneyBadgerUniverseLLC/Tessera_Grid_Apple) — Cellular automata experiments for iPhone and iPad.
+- [Tessera Bloom](https://github.com/HoneyBadgerUniverseLLC/Tessera_Bloom) — A pocket garden of living patterns for iPhone, iPad and Apple Watch.
+- [Pebble Pal](https://github.com/HoneyBadgerUniverseLLC/Pebble_Pal_iPhone) — A native SwiftUI virtual pet rock.
+- [HB PILOT for macOS](https://github.com/HoneyBadgerUniverseLLC/HB_PILOT_macOS) — Native Mac edition of HB PILOT, continuing the 1981 FREDDIE PILOT interpreter.
+
 - [TesseraGrid](https://github.com/HoneyBadgerUniverseLLC/TesseraGrid) — cellular automata
 - [Farthing Register](https://github.com/HoneyBadgerUniverseLLC/Farthing_Register) and [HB SunRise](https://github.com/HoneyBadgerUniverseLLC/HB_SunRise) — local finance and historical data
 - [HB Continuum](https://github.com/HoneyBadgerUniverseLLC/HB_Continuum) and [HB Sentinel](https://github.com/HoneyBadgerUniverseLLC/HB_Sentinel) — local archive and research
